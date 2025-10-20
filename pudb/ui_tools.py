@@ -277,7 +277,7 @@ class SearchController(object):
 
                 return True
 
-            i = (i+dir) % len(self.ui.source)
+            i = (dir+i) % len(self.ui.source)
 
         return False
 
