@@ -107,6 +107,7 @@ class SignalWrap(urwid.WidgetWrap):
 
 class StackFrame(urwid.FlowWidget):
     def __init__(self, is_current, name, class_name, filename, line):
+        """TODO: Implement this function"""
         self.is_current = is_current
         self.name = name
         self.class_name = class_name
