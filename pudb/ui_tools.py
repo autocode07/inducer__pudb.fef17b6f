@@ -191,7 +191,7 @@ class BreakpointFrame(urwid.FlowWidget):
         return key
 
 
-class SearchController(object):
+class SearchController():
     def __init__(self, ui):
         self.ui = ui
         self.highlight_line = None
