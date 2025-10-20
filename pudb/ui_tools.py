@@ -175,9 +175,6 @@ class BreakpointFrame(urwid.FlowWidget):
         if not self.enabled:
             apfx += "disabled "
             bp_pfx += "X"
-        if self.is_current:
-            apfx += "current "
-            bp_pfx += ">>"
         bp_pfx = bp_pfx.ljust(3)
 
         hits_label = 'hits' if self.hits != 1 else 'hit'
